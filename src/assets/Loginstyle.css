@@ -1,0 +1,41 @@
+.D1{
+    background-color: black;
+    padding-left: 40%;
+    height: 96vh;
+    
+    
+}
+
+h1{
+    padding-top:15% ;
+    color: white;
+    font-size: 32px;
+}
+input{
+    height: 30px;
+    padding: 6px;
+    border-radius: 10px;
+}
+
+button{
+    color: white;
+    height: 40px;
+    width: 150px;
+    border-radius: 10px;
+    background-color: red;
+    font-size: 17px;
+    margin-left: 20px;
+    font-weight: 700;
+}
+.btn:hover{
+    background-color:lightgreen;
+    color: blue;
+}
+
+a{
+    text-decoration: none ;
+     color: blue;
+     font-weight: 600;
+     font-size: 17px;
+     padding-left: 20px  ;
+}
